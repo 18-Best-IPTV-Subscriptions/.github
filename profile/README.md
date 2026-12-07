@@ -16,18 +16,18 @@ This guide compares 18 IPTV subscription providers based on their advertised cha
 | 1 | [**TereaTV**](https://tereatv.com/billing/aff.php?aff=106 ) | 50,000+ | $15 | 24 Hours |
 | 2 | [**HomeRun IPTV**](https://homeruniptv.com/?aff=7 ) | 19,000+ | $13 | 24 Hours |
 | 3 | [**Bunny Stream**](https://bunnystream.com/clients/aff.php?aff=356) | 16,000+ | $15 | 24 Hours |
-| 4 | [**AlakhIPTV**](https://www.alakhiptv.com/) | 28,000–50,000+ | $15 | 24 Hours |
+| 4 | [**AlakhIPTV**](https://iptvtech.org/bestiptv) | 28,000–50,000+ | $15 | 24 Hours |
 | 5 | [**TIVILIVE**](https://tivi-live.com/billing/aff.php?aff=54 ) | 28,000+ | $15 | 24 Hours |
 | 6 | [**Flash4K IPTV**](https://flash4kiptv.com/whmcs/aff.php?aff=42) | 18,000+ | $11.99 | 36 Hours |
 | 7 | [**KroozTV**](https://sites.google.com/view/best-iptv-free-trials/) | 30,000+ | $15 | 24 Hours |
-| 8 | [**SmartiFlix**](https://smartiflix.com/?coupon=webix) | 61,000+ | $14 | 24 Hours |
+| 8 | [**SmartiFlix**](https://sites.google.com/view/top-iptv-providers-review/) | 61,000+ | $14 | 24 Hours |
 | 9 | [**ViewTVY**](https://viewtvy.com/billing/aff.php?aff=2) | 44,000+ | $15 | 24 Hours |
 | 10 | [**VocoTV**](https://sites.google.com/view/best-uk-iptv-providers/ ) | 5,000+ | $15 | 24 Hours |
 | 11 | [**TVCorn**](https://sites.google.com/view/top-iptv-providers-review/) | 40,000+ | $17.90 | Check Provider |
 | 12 | [**Yourflix4K**](https://sites.google.com/view/top-iptv-france/ ) | 60,000+ | Varies | Check Provider |
 | 13 | [**XtreamHD**](https://sites.google.com/view/xtremehdsiptv/ ) | 20,000+ | $15.99 | 36 Hours |
 | 14 | [**Sofa IPTV**](https://sofaiptv.com/?aff=14 ) | 20,000+ | $13 | 24 Hours |
-| 15 | [**Zorba IPTV**](https://www.zorba.network/customer/aff.php?aff=2) | 50,000+ | $15 | 24 Hours |
+| 15 | [**Zorba IPTV**](https://sites.google.com/view/xtremehdsiptv/) | 50,000+ | $15 | 24 Hours |
 | 16 | [**FreeGoTV**](https://freegotv.com/billing/aff.php?aff=168 ) | 50,000+ | $15 | 24 Hours |
 | 17 | [**Volar IPTV**](https://volartv.com/billing/aff.php?aff=1) | Not Confirmed | Not Confirmed | Check Provider |
 | 18 | [**Double Click TV**](https://sites.google.com/view/top-iptv-services-worldwide/ ) | 18,000+ | $15 | 24 Hours |
